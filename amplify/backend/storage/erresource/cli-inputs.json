@@ -1,0 +1,16 @@
+{
+  "resourceName": "erresource",
+  "policyUUID": "82d82d9d",
+  "bucketName": "er-res-bucket",
+  "storageAccess": "authAndGuest",
+  "guestAccess": [
+    "CREATE_AND_UPDATE"
+  ],
+  "authAccess": [
+    "CREATE_AND_UPDATE",
+    "READ",
+    "DELETE"
+  ],
+  "triggerFunction": "S3Triggerc8820baf",
+  "groupAccess": {}
+}
